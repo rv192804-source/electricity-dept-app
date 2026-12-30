@@ -136,7 +136,7 @@ if st.session_state["active_mode"] == "URJAS":
             slabs = ["0 - 3 days", "4 - 6 days", "7 - 15 days", "16 - 30 days", "MORE THAN 30 DAYS"]
 
             # Broadened keywords and column patterns for seamless sheet matching
-            sheet_configs = [
+           sheet_configs = [
                 {"title": "NSC LT Application", "keywords": ["nsc lt", "nsc", "new service"], "dc_patterns": ["DC", "ZONE"], "date_patterns": ["DATEOFAPPLICATION", "APP_DATE", "DATE"]},
                 {"title": "LT Load Change", "keywords": ["load change", "load_change", "lt load"], "dc_patterns": ["DCNAME", "DC", "ZONE"], "date_patterns": ["DATEOFAPP", "DATE"]},
                 {"title": "Meter Replacement App", "keywords": ["meter replacement", "meter_rep", "replacement"], "dc_patterns": ["DC", "ZONE"], "date_patterns": ["DATEOFAPPLICATION", "DATEOFAPP", "DATE"]},
