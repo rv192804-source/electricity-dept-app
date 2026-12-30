@@ -354,17 +354,20 @@ if st.session_state["active_mode"] == "URJAS":
                     cat_grand_total += row_sum
                     ws_time.row_dimensions[curr_row].height = 18
 
-                # Total Row (Merged SR/NO. + Zone or clean yellow fill)
+                # Total Row (Merge SR/NO. + Zone)
                 tot_row = h_row + 1 + len(zones)
-                tot_empty = ws_time.cell(row=tot_row, column=start_col, value="")
-                tot_empty.fill = fill_yellow
-                tot_empty.border = thin_border
+                ws_time.merge_cells(
+                    start_row=tot_row,
+                    start_column=start_col,
+                    end_row=tot_row,
+                    end_column=start_col + 1,
+                )
 
-                lbl_tot = ws_time.cell(row=tot_row, column=start_col + 1, value="Total")
+                lbl_tot = ws_time.cell(row=tot_row, column=start_col, value="Total")
                 lbl_tot.fill = fill_yellow
                 lbl_tot.font = font_total
                 lbl_tot.alignment = align_center
-                lbl_tot.border = thin_border
+                apply_border_to_range(ws_time, tot_row, start_col, tot_row, start_col + 1, thin_border)
 
                 for s_idx, slab in enumerate(slabs):
                     s_tot = slab_totals[slab]
