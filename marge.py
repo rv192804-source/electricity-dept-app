@@ -146,4 +146,4 @@ if st.session_state["active_mode"] == "URJAS":
                 {"title": "LT Change Of Category", "keywords": ["change of category", "category_change", "category"], "dc_patterns": ["DC", "ZONE"], "date_patterns": ["DATEOFAPP", "DATE"]},
                 {"title": "Cabel Replacement APP", "keywords": ["cabel", "cable", "cable_rep"], "dc_patterns": ["DC", "ZONE"], "date_patterns": ["DATEOFAPP", "DATE"]},
                 {"title": "Transformer Fail App", "keywords": ["transformer", "transformer fail", "tf_fail"], "dc_patterns": ["DC", "ZONE"], "date_patterns": ["DATEOFAPPLICATION", "DATEOFAPP", "DATE"]},
-                {"title": "LT Line/Meter Shifting App", "keywords": ["shifting", "meter shifting", "line shifting"], "dc_patterns": ["DC", "ZONE"], "date_patterns": ["DATEOFAPPLICATION", "DATEOFAPP", "DATE"]},
+                {"title": "LT Line/Meter Shifting App", "keywords": ["shifting", "meter shifting", "line shifting"], "dc_patterns": ["DC", "ZONE"], "date_patterns": ["DATEOFAPPLICATION", "DATEOFAPP", "DATE"]},]
